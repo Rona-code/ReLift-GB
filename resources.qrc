@@ -1,0 +1,10 @@
+<RCC>
+	<qresource prefix="icons">
+		<file>resources/Icone.png</file>
+	</qresource>
+	<qresource prefix="/translations">
+		<file>resources/translations/relift-gb_fr.qm</file>
+		<file>resources/translations/relift-gb_en.qm</file>
+		<file>resources/translations/relift-gb_ja.qm</file>
+	</qresource>
+</RCC>
